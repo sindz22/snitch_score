@@ -1,7 +1,5 @@
 # Krikbuzz Live: a live cricket match centre with AI
 
-Full Stack Developer · Build (India AI Open, Round 2). Deadline: Sun 27 Dec 2026, 11:59 PM IST.
-
 ## Overview
 
 India watches cricket on its phone. When a match is on, millions of fans open the same screen at the same second: the score must update in under a second for everyone, a fan who loses network must catch up without missing a ball, and the app should feel alive with commentary, predictions and chat. Build Krikbuzz Live: a real-time match centre that any fan would keep open through a match.
